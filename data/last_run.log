@@ -5,7 +5,8 @@
 [等待] 第 3 次抓取未取得今日开奖，80 秒后重试…
 [等待] 第 4 次抓取未取得今日开奖，80 秒后重试…
 [warn] 官网开奖接口失败：多次抓取均为空
-[warn] 已回退到 500.com（2026 年）
+[warn] 500.com 2026 也失败：请求失败 https://datachart.500.com/ssq/history/newinc/history.php?start=26001&end=26999: <urlopen error [Errno 101] Network is unreachable>
+[warn] 500.com 2025 也失败：请求失败 https://datachart.500.com/ssq/history/newinc/history.php?start=25001&end=25999: <urlopen error [Errno 101] Network is unreachable>
 [抓取] 新增 0 期，最新 2026142
 [复盘] 2026142 已复盘，跳过
 [选号] 2026143 沿用（票型 A）

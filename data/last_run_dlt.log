@@ -1,11 +1,11 @@
 [state] 历史 2959 期 / 已下注 12 期 / 台账 11 条
-[warn] 体彩官网失败：请求失败 https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=10&isVerify=1&pageNo=1: HTTP Error 567: Unknown Status
+[warn] 体彩官网失败：请求失败 https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=10&isVerify=1&pageNo=1: <urlopen error timed out>
 [等待] 第 1 次抓取未取得今日开奖，80 秒后重试…
 [等待] 第 2 次抓取未取得今日开奖，80 秒后重试…
 [等待] 第 3 次抓取未取得今日开奖，80 秒后重试…
 [等待] 第 4 次抓取未取得今日开奖，80 秒后重试…
 [warn] 体彩官网失败：多次抓取均为空
-[warn] 已回退 500.com
+[warn] 500.com 也失败：请求失败 https://datachart.500.com/dlt/history/newinc/history.php?start=26001&end=26999: <urlopen error [Errno 101] Network is unreachable>
 [抓取] 新增 0 期，最新 26141
 [复盘] 26141 已复盘
 [选号] 26142 沿用（票型 P20）
